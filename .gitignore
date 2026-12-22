@@ -1,4 +1,21 @@
-archive/
+# Virtual environment
 .venv/
+venv/
 
+# Git metadata
+.git/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Archived files
+archive/*.zip
+archive/*.tar
+archive/*.gz
