@@ -106,13 +106,13 @@ Complete this section when the dataset details are confirmed:
 
 | Field | Details |
 |---|---|
-| Dataset name | `[Add dataset name]` |
+| Dataset name | `[provided in notebook]` |
 | Source | `[Add source or original dataset URL]` |
 | Language | Bengali (`bn`) |
 | Data format | `[CSV / JSON / Excel / other]` |
-| Number of records | `[Add count]` |
-| Licence / usage terms | `[Add licence or usage restrictions]` |
-| Last updated | `[YYYY-MM-DD]` |
+| Number of records | `[~25,000]` |
+| Licence / usage terms | `[Null]` |
+| Last updated | `[2026-12-27]` |
 
 Please retain the original dataset attribution and follow the dataset's licence and usage conditions.
 
